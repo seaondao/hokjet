@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="/Images/sakura.ico" type="image/x-icon">
   <title>HOKJET — Thai Street Food Survival Tee</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- HERO -->
+  <!-- ═══════════════════════════════════ HERO ══ -->
   <section class="hero" id="hero">
     <div class="hero__bg">
       <img src="Images/LandingImage.png" alt="" class="hero__bg-img" aria-hidden="true" />
@@ -16,7 +17,7 @@
     <div class="hero__overlay"></div>
 
     <nav class="nav">
-      <a href="#hero" class="nav__logo">HOKJET <span aria-label="Thailand">🇹🇭</span></a>
+      <a href="#hero" class="nav__logo">HOKJET<span aria-label="Thailand">🇹🇭</span></a>
       <ul class="nav__links">
         <li><a href="#product">Shop</a></li>
         <li><a href="#about">About</a></li>
@@ -31,12 +32,100 @@
     </div>
   </section>
 
-  <!-- PRODUCT -->
+  <!-- ══════════════════════════════════ PRODUCT ══ -->
   <section class="product" id="product">
     <div class="product__inner">
+
+      <!-- Product image carousel -->
       <div class="product__image-wrap">
-        <img src="Images/T-shirtG1.png" alt="HOKJET Street Food Survival Tee — white t-shirt with Thai number guide print" class="product__image" />
-      </div>
+        <div class="product-carousel" id="productCarousel">
+
+          <div class="product-carousel__stage">
+
+            <div class="product-carousel__track">
+
+              <!-- 1 · Default product shot -->
+              <div class="product-carousel__slide is-active"
+                   data-caption="Your Thai street food survival kit.">
+                <img src="Images/T-shirtG1.png"
+                     alt="HOKJET Street Food Survival Tee — white tee with Thai number guide print"
+                     class="product-carousel__media" />
+              </div>
+
+              <!-- 2 · Folded -->
+              <div class="product-carousel__slide"
+                   data-caption="Soft. Oversized. Ready for the market.">
+                <img src="Images/Folded.png"
+                     alt="Folded HOKJET tee"
+                     class="product-carousel__media" />
+              </div>
+
+              <!-- 3 · Person front -->
+              <div class="product-carousel__slide"
+                   data-caption="Lost in Bangkok? Not anymore.">
+                <img src="Images/Person 1 Front.png"
+                     alt="Person wearing HOKJET tee, front view"
+                     class="product-carousel__media" />
+              </div>
+
+              <!-- 4 · Women -->
+              <div class="product-carousel__slide"
+                   data-caption="This is SO KAWAII. 🌸 And it actually works.">
+                <img src="Images/Women1.png"
+                     alt="Woman wearing HOKJET tee"
+                     class="product-carousel__media" />
+              </div>
+
+              <!-- 5 · Video -->
+              <div class="product-carousel__slide"
+                   data-caption="เท่าไหร่? — Now you know.">
+                <video class="product-carousel__media" muted loop playsinline>
+                  <source src="Images/HowMuch-50Bhat.mp4" type="video/mp4">
+                </video>
+              </div>
+
+            </div><!-- /.product-carousel__track -->
+
+            <!-- Prev / Next arrows -->
+            <button class="product-carousel__arrow product-carousel__arrow--prev"
+                    aria-label="Previous image">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2.5"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button class="product-carousel__arrow product-carousel__arrow--next"
+                    aria-label="Next image">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2.5"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+
+          </div><!-- /.product-carousel__stage -->
+
+          <!-- Caption -->
+          <p class="product-carousel__caption">Your Thai street food survival kit.</p>
+
+          <!-- Dot indicators -->
+          <div class="product-carousel__dots" role="tablist" aria-label="Product images">
+            <button class="product-carousel__dot is-active" role="tab"
+                    aria-label="Image 1" aria-selected="true"></button>
+            <button class="product-carousel__dot" role="tab"
+                    aria-label="Image 2" aria-selected="false"></button>
+            <button class="product-carousel__dot" role="tab"
+                    aria-label="Image 3" aria-selected="false"></button>
+            <button class="product-carousel__dot" role="tab"
+                    aria-label="Image 4" aria-selected="false"></button>
+            <button class="product-carousel__dot" role="tab"
+                    aria-label="Image 5" aria-selected="false"></button>
+          </div>
+
+        </div><!-- /.product-carousel -->
+      </div><!-- /.product__image-wrap -->
+
       <div class="product__copy">
         <p class="product__label">HOKJET — เท่าไหร่?</p>
         <h2 class="product__headline">The Street Food<br>Survival Tee</h2>
@@ -45,17 +134,20 @@
           <strong>เท่าไหร่?</strong> means <em>How Much?</em> — and now you'll always know
           the answer. Thai number guide printed right on the shirt.
         </p>
-        <p class="product__price">$40.00</p>
-        <a href="https://www.etsy.com/listing/4516124158/unisex-garment-dyed-t-shirt" target="_blank" class="btn btn--dark">Buy Now</a>
-        <p class="product__shipping">Free worldwide shipping</p>
+        <p class="product__price">$20.68 + Shipping</p>
+        <a href="https://www.etsy.com/listing/4516124158/unisex-garment-dyed-t-shirt"
+           target="_blank" rel="noopener"
+           class="btn btn--dark">Buy Now</a>
+        <p class="product__shipping">worldwide shipping</p>
       </div>
+
     </div>
   </section>
 
-  <!-- ABOUT anchor -->
+  <!-- About anchor -->
   <div id="about"></div>
 
-  <!-- FOOTER -->
+  <!-- ═══════════════════════════════════ FOOTER ══ -->
   <footer class="footer" id="footer">
     <p class="footer__logo">HOKJET</p>
     <p class="footer__copy">&copy; 2026 HOKJET. All rights reserved.</p>
